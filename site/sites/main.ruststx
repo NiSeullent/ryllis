@@ -1,0 +1,63 @@
+@site {
+  name: "Nyase Note"
+  description: "Blog + Wiki Platform - MediaWiki + OpenNamu + Blog Style"
+}
+
+@route GET / {
+  handler: "HomeHandler"
+  template: "index.html"
+}
+
+@route GET /blog {
+  handler: "BlogListHandler"
+  template: "index.html"
+}
+
+@route GET /blog/:id {
+  handler: "BlogDetailHandler"
+  template: "index.html"
+}
+
+@route GET /wiki {
+  handler: "WikiListHandler"
+  template: "index.html"
+}
+
+@route GET /wiki/:slug {
+  handler: "WikiDetailHandler"
+  template: "index.html"
+}
+
+@route GET /search {
+  handler: "SearchHandler"
+  template: "index.html"
+}
+
+@route POST /api/blog {
+  handler: "CreateBlogHandler"
+}
+
+@route PUT /api/blog/:id {
+  handler: "UpdateBlogHandler"
+}
+
+@route DELETE /api/blog/:id {
+  handler: "DeleteBlogHandler"
+}
+
+@route POST /api/wiki {
+  handler: "CreateWikiHandler"
+}
+
+@route PUT /api/wiki/:slug {
+  handler: "UpdateWikiHandler"
+}
+
+@route GET /api/wiki/:slug/history {
+  handler: "WikiHistoryHandler"
+}
+
+@route GET default {
+  handler: "DefaultHandler"
+  template: "index.html"
+}

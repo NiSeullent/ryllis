@@ -1,0 +1,46 @@
+@site {
+  name: "Example API"
+  description: "Example API demonstrating static content support"
+}
+
+@route GET / {
+  html: {
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <title>Welcome to Anemone</title>
+    </head>
+    <body>
+      <h1>Welcome to Anemone Framework</h1>
+      <p>This is a static HTML response.</p>
+    </body>
+    </html>
+  }
+}
+
+@route GET /hello {
+  text: {
+    Hello, World!
+    This is a plain text response from Anemone Framework.
+  }
+}
+
+@route GET /api/status {
+  handler: "StatusHandler"
+}
+
+@route GET default {
+  html: {
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <title>404 Not Found</title>
+    </head>
+    <body>
+      <h1>404 - Page Not Found</h1>
+      <p>The requested page could not be found.</p>
+    </body>
+    </html>
+  }
+}
+

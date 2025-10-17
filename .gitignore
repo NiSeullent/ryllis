@@ -1,0 +1,37 @@
+# Binaries
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output
+*.out
+
+# Go workspace file
+go.work
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Anemone specific
+gateway/sock/*.rsock
+logs/
+*.log
+
+# React / Vite
+renderer/react/node_modules/
+renderer/react/dist/
+renderer/react/.vite/
+

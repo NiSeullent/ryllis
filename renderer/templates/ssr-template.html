@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{.Title}}</title>
+  <meta name="description" content="{{.Description}}">
+  
+  <!-- SSR 렌더링된 스타일 -->
+  {{if .Styles}}
+  <style>{{.Styles}}</style>
+  {{end}}
+  
+  <!-- 클라이언트 CSS -->
+  {{range .CSSFiles}}
+  <link rel="stylesheet" href="{{.}}">
+  {{end}}
+</head>
+<body>
+  <!-- SSR 렌더링된 React 컨텐츠 -->
+  <div id="root">{{.Content}}</div>
+  
+  <!-- 초기 상태 (hydration용) -->
+  {{if .InitialState}}
+  <script>
+    window.__INITIAL_STATE__ = {{.InitialState}};
+  </script>
+  {{end}}
+  
+  <!-- 클라이언트 JavaScript -->
+  {{range .JSFiles}}
+  <script type="module" src="{{.}}"></script>
+  {{end}}
+</body>
+</html>
+

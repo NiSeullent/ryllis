@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anemone - Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 60px;
+            max-width: 800px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            color: #667eea;
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        p {
+            color: #4a5568;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        .info {
+            background: #f7fafc;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 8px;
+        }
+        .info strong {
+            color: #667eea;
+        }
+        .badge {
+            display: inline-block;
+            background: #48bb78;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌸 Anemone</h1>
+        <p>모듈형 웹 애플리케이션 프레임워크에 오신 것을 환영합니다!</p>
+        <p>Anemone은 UDP 기반의 커스텀 소켓 통신과 모듈형 아키텍처를 결합한 혁신적인 시스템입니다.</p>
+        
+        <div class="info">
+            <p><strong>Backend Processed:</strong> {{.backend_status}}</p>
+            <p><strong>Timestamp:</strong> {{.timestamp}}</p>
+            <p><strong>Site:</strong> {{.site.name}}</p>
+            <p><strong>Description:</strong> {{.site.description}}</p>
+        </div>
+        
+        <span class="badge">✓ Backend Processed Rendering</span>
+    </div>
+</body>
+</html>
+

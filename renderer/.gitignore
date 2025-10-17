@@ -1,0 +1,32 @@
+# Binaries
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# React build outputs
+react/dist/
+react/dist-ssr/
+react/node_modules/
+
+# Sock files
+gateway/sock/*.rsock
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
